@@ -1,4 +1,4 @@
-// Q9: Fetch and display company information
+// Q9
 fetch("https://jsonplaceholder.typicode.com/users/4")
   .then(response => response.json())
   .then(user => {
