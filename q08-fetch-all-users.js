@@ -1,4 +1,4 @@
-// Q8: Display multiple users using forEach()
+// Q8
 fetch("https://jsonplaceholder.typicode.com/users")
   .then(response => response.json())
   .then(users => {
