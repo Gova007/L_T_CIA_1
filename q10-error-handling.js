@@ -1,4 +1,4 @@
-// Q10: Handle errors using Fetch API
+// Q10
 fetch("https://jsonplaceholder.typicode.com/users/1")
   .then(response => {
     if (!response.ok) {
