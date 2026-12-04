@@ -1,4 +1,4 @@
-// Q4: Convert a JavaScript object into a JSON string using JSON.stringify()
+// Q4
 let student = { name: "Kiran", age: 21, city: "Mysore" };
 
 let jsonString = JSON.stringify(student);
