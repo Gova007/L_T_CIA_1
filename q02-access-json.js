@@ -1,4 +1,4 @@
-// Q2: Access JSON properties
+// Q2
 let student = {
   "name": "Priya",
   "age": 22,
